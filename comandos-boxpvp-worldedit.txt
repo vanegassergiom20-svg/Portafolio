@@ -1,0 +1,47 @@
+1. Combate, PvP y reglas del mundo (Vanilla / Paper)
+/gamerule pvp true: activa el combate entre jugadores.
+
+/gamerule keepInventory false / true: define si al morir se sueltan o se conservan los ítems (se al probar zonas antes de abrir).
+
+/gamerule doImmediateRespawn true: elimina la pantalla de reaparición para un ritmo más ágil en pruebas o arenas.
+
+/gamerule naturalRegeneration true / false: controla la regeneración natural de vida.
+
+/gamerule mobGriefing false: evita que explosiones, endermen u otras entidades dañen el mapa o estructuras.
+
+/gamerule doMobSpawning false: evita que aparezcan mobs naturales estorbando en el mapa o la arena.
+
+/gamerule doTileDrops false y /gamerule doEntityDrops false: evitan llenar el suelo de bloques o drops al hacer pruebas o limpiar.
+
+/difficulty hard / normal / easy / peaceful: ajusta la dificultad general del servidor.
+
+2. Spawns, teletransporte y pruebas de jugador
+/setworldspawn: establece el punto de aparición global del mundo.
+
+/spawnpoint <jugador>: define el punto de reaparición de un jugador específico.
+
+/tp <jugador> <x> <y> <z> o /tp <jugadorA> <jugadorB>: teletransporta rápido entre zonas o jugadores.
+
+/gamemode survival <jugador>, /gamemode creative <jugador>, /gamemode adventure <jugador>, /gamemode spectator <jugador>: cambia modos de juego al probar mecánicas o revisar arenas.
+
+/effect give <jugador> <efecto> [segundos] [amplificador] [ocultar_particulas]: aplica efectos temporales (por ejemplo, resistance, speed, night_vision, regeneration) para probar zonas o mecánicas.
+
+/effect clear <jugador>: quita todos los efectos activos.
+
+/clear <jugador>: limpia el inventario al probar kits, entregas o estados de combate.
+
+/kill @e[type=!player,distance=..20]: limpia entidades no jugador en un radio cercano durante pruebas.
+
+3.Consola del servidor (.bat / terminal)
+
+op <jugador> y deop <jugador>: otorga o retira permisos de operador.
+
+whitelist add <jugador> / whitelist remove <jugador> / whitelist on / whitelist off: controla el acceso de jugadores en pruebas.
+
+save-all: fuerza el guardado del mundo y datos en disco.
+
+stop: cierra el servidor de forma limpia para evitar corrupción de mundos o configuraciones.
+
+tps o paper version (en PaperMC): revisa el rendimiento y la versión del servidor.
+
+entre muchos mas comandos.
