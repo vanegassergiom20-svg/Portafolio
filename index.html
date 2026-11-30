@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sergio Vanegas Martínez | Desarrollo y Administración de Servidores</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
+    p { color: var(--muted); }
+    h2 { font-size: 1.35rem; margin: 2rem 0 1rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      display: block;
+      background: #090d16;
+    }
+    .card-body { padding: 1.1rem; }
+    .card-body h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .card-body p { font-size: 0.92rem; }
+    footer {
+      margin-top: 2.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sergio Vanegas Martínez</h1>
+      <div class="subtitle">Tecnología en Desarrollo de Software · Administración de Servidores &amp; Plugins</div>
+      <p>
+        Configuración de servidores Java, gestión de rangos y permisos con LuckPerms, integración con Vault y
+        personalización de chat con EssentialsX y EssentialsXChat, además de proyectos de programación en Python y web.
+      </p>
+    </header>
+
+    <section>
+      <h2>Evidencias de Configuración de Servidor (PaperMC · LuckPerms · EssentialsX)</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="Portafolio/2026-11-30_22.57.03.png" alt="Prefijo admin y mensaje de prueba en el chat de Minecraft" />
+          <div class="card-body">
+            <h3>Formato de Chat y Rango en Juego</h3>
+            <p>
+              Integración de LuckPerms, Vault y EssentialsXChat mostrando el rango y el mensaje de prueba limpio en el chat.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="Portafolio/Captura.PNG" alt="Salida de consola con lp user Beobush info y recargas de EssentialsX" />
+          <div class="card-body">
+            <h3>Verificación en Consola (LuckPerms &amp; EssentialsX)</h3>
+            <p>
+              Comprobación de usuario, grupo padre, prefijo asignado y recarga limpia de plugins en la consola del servidor.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      Portafolio de proyectos y administración técnica · Tuluá, Valle del Cauca
+    </footer>
+  </div>
+</body>
+</html>
